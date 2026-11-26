@@ -6,10 +6,10 @@ public class Book {
     String title;
     String author;
     int year;
-    
+
     // TODO 2: void printInfo()      prints exactly: Java Basics by Suda (2024)
     void printInfo(){
-        System.out.print(title + " By " + author + " " + year);
+        System.out.print(title + " By " + "author" + "("+year+")");
     }
     // TODO 3: boolean isAvailable() returns available
     // TODO 4: void borrow()         sets available to false
