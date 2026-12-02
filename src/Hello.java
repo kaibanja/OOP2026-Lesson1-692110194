@@ -2,6 +2,6 @@
 public class Hello {
     // TODO: write the main method. It prints exactly: Hello, Java!
     public static void main(String[] args) {
-        System.out.print("Hello, .\\scripts\\run-all.sh\njava!");
+        System.out.println("Hello, Java!");
     }
 }
